@@ -57,6 +57,24 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        success: {
+          DEFAULT: "hsl(var(--success))",
+          foreground: "hsl(var(--success-foreground))",
+        },
+        warning: {
+          DEFAULT: "hsl(var(--warning))",
+          foreground: "hsl(var(--warning-foreground))",
+        },
+        audit: {
+          critical: "hsl(var(--audit-alert-critical))",
+          high: "hsl(var(--audit-alert-high))",
+          medium: "hsl(var(--audit-alert-medium))",
+          low: "hsl(var(--audit-alert-low))",
+        },
+      },
+      fontFamily: {
+        sans: ["Inter", "system-ui", "sans-serif"],
+        display: ["Outfit", "Inter", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",

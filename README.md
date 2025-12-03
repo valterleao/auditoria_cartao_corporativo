@@ -564,4 +564,4 @@ A implementação utiliza tecnologias modernas e escaláveis, com armazenamento 
 **Versão do Documento:** 1.0  
 **Data de Criação:** 2025  
 **Última Atualização:** 2025  
-**Autor:** Sistema Corporate Card Guardian
+**Autor:** Francisco Leão
